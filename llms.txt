@@ -1,0 +1,25 @@
+# Tool Mesh
+
+> Distributed tool orchestration platform that auto-discovers, normalizes, routes, and executes tools across different APIs and protocols (OpenAPI, MCP, REST, Anthropic, OpenAI) for LLM applications.
+
+## Docs
+
+- [README](README.md): Overview, installation, usage examples, complete API reference
+- [SPEC](SPEC.md): Original requirements and design specification
+- [pkg/sdk/types.go](pkg/sdk/types.go): Core types - Tool, ToolCall, ToolResult, discovery sources, validation, routing strategies, LLM format converters
+- [internal/core/registry.go](internal/core/registry.go): Tool registry for registration, lookup, filtering, and search with in-memory index backed by persistent storage
+- [internal/core/executor.go](internal/core/executor.go): HTTPExecutor validates arguments and executes tool calls via HTTP requests; includes test executors
+- [internal/core/schema_parser.go](internal/core/schema_parser.go): Parses OpenAPI 3.0 specs into Tool definitions and parameters
+- [internal/routing/router.go](internal/routing/router.go): Routes tool calls to executors using strategies (round-robin, random, primary, latency)
+- [internal/routing/fallback_engine.go](internal/routing/fallback_engine.go): Fallback chains - tries secondary executors when primary tools fail
+- [internal/routing/rate_limiter.go](internal/routing/rate_limiter.go): Per-tool and global rate limiting to prevent overload
+- [internal/protocol/openapi_adapter.go](internal/protocol/openapi_adapter.go): Discovers tools from OpenAPI 3.0 specifications
+- [internal/protocol/mcp_adapter.go](internal/protocol/mcp_adapter.go): Discovers tools from MCP (Model Context Protocol) servers
+- [internal/protocol/rest_adapter.go](internal/protocol/rest_adapter.go): Discovers tools from generic REST APIs
+- [internal/protocol/anthropic_adapter.go](internal/protocol/anthropic_adapter.go): Converts to Anthropic tool-use format and discovers from Anthropic servers
+- [internal/protocol/openai_adapter.go](internal/protocol/openai_adapter.go): Converts to OpenAI function-calling format and discovers from OpenAI servers
+- [internal/storage/sqlite.go](internal/storage/sqlite.go): Persists tool definitions to SQLite database
+- [internal/cache/tool_cache.go](internal/cache/tool_cache.go): In-memory cache with TTL for discovered tools
+- [internal/observability/tracer.go](internal/observability/tracer.go): Distributed tracing for tool calls
+- [internal/observability/metrics.go](internal/observability/metrics.go): Prometheus metrics for calls, latencies, success rates
+- [internal/config/loader.go](internal/config/loader.go): Loads configuration from files and environment

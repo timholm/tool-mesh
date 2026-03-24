@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/factory/tool-mesh/pkg/sdk"
+	"github.com/timholm/tool-mesh/pkg/sdk"
 )
 
 // Executor is the interface satisfied by anything that can run a tool call.

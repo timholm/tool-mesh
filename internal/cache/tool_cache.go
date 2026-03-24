@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/factory/tool-mesh/pkg/sdk"
+	"github.com/timholm/tool-mesh/pkg/sdk"
 )
 
 // entry is a cache slot holding a tool and its expiration time.

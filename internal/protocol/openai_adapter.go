@@ -1,8 +1,8 @@
 package protocol
 
 import (
-	"github.com/factory/tool-mesh/internal/core"
-	"github.com/factory/tool-mesh/pkg/sdk"
+	"github.com/timholm/tool-mesh/internal/core"
+	"github.com/timholm/tool-mesh/pkg/sdk"
 )
 
 // OpenAIAdapter converts tool-mesh tools to/from the OpenAI function-calling format.

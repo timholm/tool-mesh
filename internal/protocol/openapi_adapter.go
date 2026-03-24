@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/factory/tool-mesh/internal/core"
-	"github.com/factory/tool-mesh/pkg/sdk"
+	"github.com/timholm/tool-mesh/internal/core"
+	"github.com/timholm/tool-mesh/pkg/sdk"
 )
 
 // OpenAPIAdapter discovers and executes tools defined by OpenAPI 3.0 specifications.

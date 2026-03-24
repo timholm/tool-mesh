@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/factory/tool-mesh/pkg/sdk"
+	"github.com/timholm/tool-mesh/pkg/sdk"
 )
 
 // RESTAdapter discovers tools from a REST config file and executes them over HTTP.

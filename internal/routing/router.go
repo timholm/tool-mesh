@@ -7,7 +7,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/factory/tool-mesh/pkg/sdk"
+	"github.com/timholm/tool-mesh/pkg/sdk"
 )
 
 // ExecutorEntry pairs a tool with its executor.

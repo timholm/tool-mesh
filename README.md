@@ -9,13 +9,13 @@ Tool Mesh solves the 60-80% of development time wasted integrating external tool
 ## Install
 
 ```bash
-go install github.com/factory/tool-mesh@latest
+go install github.com/timholm/tool-mesh@latest
 ```
 
 Or import as a library in your Go application:
 
 ```bash
-go get github.com/factory/tool-mesh
+go get github.com/timholm/tool-mesh
 ```
 
 ## Usage
@@ -23,9 +23,9 @@ go get github.com/factory/tool-mesh
 ### Register a tool
 
 ```go
-import "github.com/factory/tool-mesh/pkg/sdk"
-import "github.com/factory/tool-mesh/internal/core"
-import "github.com/factory/tool-mesh/internal/storage"
+import "github.com/timholm/tool-mesh/pkg/sdk"
+import "github.com/timholm/tool-mesh/internal/core"
+import "github.com/timholm/tool-mesh/internal/storage"
 
 // Create a registry with SQLite storage
 store, _ := storage.NewSQLiteStore("tools.db")
@@ -58,7 +58,7 @@ registry.Register(tool)
 ### Execute a tool call
 
 ```go
-import "github.com/factory/tool-mesh/internal/routing"
+import "github.com/timholm/tool-mesh/internal/routing"
 
 // Create router and register executor
 router := routing.NewRouter(sdk.RouteRoundRobin)
@@ -82,7 +82,7 @@ result, _ := router.Route(context.Background(), call)
 ### Discover tools from OpenAPI
 
 ```go
-import "github.com/factory/tool-mesh/internal/protocol"
+import "github.com/timholm/tool-mesh/internal/protocol"
 
 // Discover tools from OpenAPI spec
 adapter := protocol.NewOpenAPIAdapter(5 * time.Second)
@@ -224,6 +224,10 @@ Tool Mesh is organized into these packages:
 - **`internal/observability/metrics.go`** - Prometheus metrics: call counts, latencies, success rates
 
 - **`internal/config/loader.go`** - Loads Tool Mesh configuration from files or environment
+
+## References
+
+- [ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities](https://arxiv.org/abs/2507.10593) — Research on tool-use evaluation frameworks for LLM applications
 
 ## License
 

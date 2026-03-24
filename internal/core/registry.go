@@ -6,8 +6,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/factory/tool-mesh/internal/storage"
-	"github.com/factory/tool-mesh/pkg/sdk"
+	"github.com/timholm/tool-mesh/internal/storage"
+	"github.com/timholm/tool-mesh/pkg/sdk"
 )
 
 // Registry manages the lifecycle of tools in the mesh.

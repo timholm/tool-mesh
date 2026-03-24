@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/factory/tool-mesh/pkg/sdk"
+	"github.com/timholm/tool-mesh/pkg/sdk"
 )
 
 // HTTPExecutor executes tool calls by making HTTP requests to the tool's endpoint.

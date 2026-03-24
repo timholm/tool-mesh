@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/factory/tool-mesh/pkg/sdk"
+	"github.com/timholm/tool-mesh/pkg/sdk"
 )
 
 // OpenAPISpec is a minimal subset of OpenAPI 3.0 used for tool extraction.

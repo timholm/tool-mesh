@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/factory/tool-mesh/internal/core"
-	"github.com/factory/tool-mesh/pkg/sdk"
+	"github.com/timholm/tool-mesh/internal/core"
+	"github.com/timholm/tool-mesh/pkg/sdk"
 )
 
 // AnthropicAdapter converts tool-mesh tools to/from the Anthropic tool-use format.
